@@ -5,7 +5,7 @@ import './App.css'
 import Navbar from './components/Navbar'
 import Manager from './components/Manager'
 import Footer from './components/Footer'
-
+//hgh
 function App() {
   const [count, setCount] = useState(0)
 
